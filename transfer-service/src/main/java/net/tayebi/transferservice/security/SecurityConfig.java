@@ -33,7 +33,7 @@ public class SecurityConfig {
                 .csrf(csrf->csrf.disable())
                 .headers(h->h.frameOptions(fo->fo.disable()))
                 .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**",
-                        "/swagger-ui/**",
+                        "/swagger-ui/**","/mcp/**",
                         "/swagger-ui.html",
                         "/v3/api-docs/**").permitAll())
 //                .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**","/api/products/**").permitAll())

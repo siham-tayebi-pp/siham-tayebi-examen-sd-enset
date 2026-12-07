@@ -34,8 +34,8 @@ public class SecurityConfig {
                 .headers(h->h.frameOptions(fo->fo.disable()))
                 .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**",
                         "/swagger-ui/**",
-                        "/swagger-ui.html",
-                        "/v3/api-docs/**").permitAll())
+                        "/swagger-ui.html","/query/**","/commands/**",
+                        "/v3/api-docs/**","/mcp/**").permitAll())
 //                .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**","/api/products/**").permitAll())
 //                .authorizeHttpRequests(ar->ar.requestMatchers("/api/products/**").hasAuthority("ADMIN"))
                 .authorizeHttpRequests(ar->ar.anyRequest().authenticated())
